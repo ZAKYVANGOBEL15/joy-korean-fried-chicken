@@ -1,0 +1,6 @@
+{
+  "name": "Joy Korean Fried Chicken",
+  "description": "Etalase digital minimalis dan interaktif untuk Joy Korean Fried Chicken — merayakan kerenyahan dua kali goreng dan tujuh balutan glaze khas Korea dalam palet earthy tones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
