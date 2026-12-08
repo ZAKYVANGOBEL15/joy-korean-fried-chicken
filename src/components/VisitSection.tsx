@@ -92,7 +92,7 @@ export function VisitSection() {
             <div
               role="tablist"
               aria-label="Select day of the week"
-              className="grid grid-cols-7 gap-1.5"
+              className="grid grid-cols-7 gap-1 sm:gap-1.5"
             >
               {OPENING_HOURS.map((item, idx) => {
                 const isSelected = idx === selectedDayIdx;
@@ -103,7 +103,7 @@ export function VisitSection() {
                     role="tab"
                     aria-selected={isSelected}
                     onClick={() => setSelectedDayIdx(idx)}
-                    className={`py-2.5 text-xs font-medium rounded-md transition-colors cursor-pointer ${
+                    className={`py-2.5 text-[11px] sm:text-xs font-medium rounded-md transition-colors cursor-pointer ${
                       isSelected
                         ? 'bg-[#C81E1E] text-white'
                         : 'bg-[#2A2420] text-[#D9D1C3] hover:text-[#F4F1EA]'

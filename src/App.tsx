@@ -7,6 +7,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { MotionConfig } from 'motion/react';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
+import { HorizontalJoyMarquee } from './components/HorizontalJoyMarquee';
 import { BentoShowcaseSection } from './components/BentoShowcaseSection';
 import { InquirySection } from './components/InquirySection';
 import { VisitSection } from './components/VisitSection';
@@ -86,6 +87,7 @@ export default function App() {
           ) : (
             <>
               <HeroSection />
+              <HorizontalJoyMarquee />
               <BentoShowcaseSection onOpenMenu={() => handleNavigate('menu')} />
               <InquirySection />
               <VisitSection />

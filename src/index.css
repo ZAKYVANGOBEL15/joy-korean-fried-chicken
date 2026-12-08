@@ -38,3 +38,18 @@
 .text-balance {
   text-wrap: balance;
 }
+
+@keyframes joy-marquee-down {
+  0% {
+    transform: translate3d(0, -50%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0%, 0);
+  }
+}
+
+.animate-joy-marquee-down {
+  animation: joy-marquee-down 16s linear infinite;
+  will-change: transform;
+}
+

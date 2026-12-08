@@ -139,6 +139,77 @@ export function HeroSection() {
                 <span>See the Spread</span>
                 <ArrowDown className="w-3.5 h-3.5 shrink-0" />
               </button>
+
+              <div className="flex items-center gap-3 bg-[#1E1A17]/60 backdrop-blur-md border border-[#F4F1EA]/20 px-4 py-2 rounded-md">
+                <a
+                  href="https://www.instagram.com/joy.koreanfriedchicken/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram Joy Korean Fried Chicken"
+                  className="text-[#F4F1EA] hover:text-[#EF4444] transition-colors p-1"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </a>
+
+                <span className="w-px h-3.5 bg-[#F4F1EA]/25" aria-hidden="true" />
+
+                <a
+                  href="https://www.facebook.com/joykoreanfriedchicken"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook Joy Korean Fried Chicken"
+                  className="text-[#F4F1EA] hover:text-[#EF4444] transition-colors p-1"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="w-4 h-4"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.5V14h2.6v8h3.4z" />
+                  </svg>
+                </a>
+
+                <span className="w-px h-3.5 bg-[#F4F1EA]/25" aria-hidden="true" />
+
+                <a
+                  href="https://www.ubereats.com/au/search?q=Joy%20Korean%20Fried%20Chicken%20Enmore"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Uber Eats Joy Korean Fried Chicken"
+                  className="text-[#F4F1EA] hover:text-[#EF4444] transition-colors p-1"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M8.5 7v4.5a2 2 0 0 0 4 0V7" />
+                    <path d="M10.5 7v10" />
+                    <path d="M15.5 7v10" />
+                    <path d="M15.5 7c1.4 0 2 1.2 2 2.8s-.6 2.7-2 2.7" />
+                  </svg>
+                </a>
+              </div>
             </div>
           </div>
 

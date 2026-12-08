@@ -48,9 +48,10 @@ export function BentoShowcaseSection({ onOpenMenu }: BentoShowcaseSectionProps) 
             </button>
           )}
         </motion.div>
+      </div>
 
-        {/* Seamless Flush 12-Column Bento Grid (gap-0, all interactive detail cards live here) */}
-        <div className="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12 gap-0 rounded-2xl overflow-hidden border border-[#1E1A17]/15 bg-[#EAE5DC]">
+      {/* Full-Width Edge-to-Edge 12-Column Bento Grid (gap-0, all interactive detail cards live here) */}
+      <div className="w-full grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12 gap-0 overflow-hidden border-y border-[#1E1A17]/15 bg-[#EAE5DC]">
           {/* BENTO 1: Signature Bottled Sauces Photo (7 cols) */}
           <motion.button
             type="button"
@@ -60,7 +61,7 @@ export function BentoShowcaseSection({ onOpenMenu }: BentoShowcaseSectionProps) 
             whileInView={{ opacity: 1 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="md:col-span-6 lg:col-span-7 h-[280px] sm:h-[360px] overflow-hidden bg-[#1E1A17] relative group cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#C81E1E]"
+            className="md:col-span-6 lg:col-span-7 h-[280px] sm:h-[360px] lg:h-[400px] overflow-hidden bg-[#1E1A17] relative group cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#C81E1E]"
           >
             <ResilientImage
               src={IMAGES.sauces}
@@ -85,7 +86,7 @@ export function BentoShowcaseSection({ onOpenMenu }: BentoShowcaseSectionProps) 
             whileInView={{ opacity: 1 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.5, delay: 0.06, ease: [0.16, 1, 0.3, 1] }}
-            className="md:col-span-6 lg:col-span-5 min-h-[260px] lg:h-[360px] bg-[#C81E1E] text-white lg:border-l lg:border-[#1E1A17]/10 p-6 sm:p-8 flex flex-col justify-between gap-6"
+            className="md:col-span-6 lg:col-span-5 min-h-[260px] lg:h-[400px] bg-[#C81E1E] text-white lg:border-l lg:border-[#1E1A17]/10 p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6"
           >
             <div className="flex items-center justify-between gap-2 text-xs text-white/80">
               <span>How We Cook</span>
@@ -251,7 +252,6 @@ export function BentoShowcaseSection({ onOpenMenu }: BentoShowcaseSectionProps) 
               </div>
             </div>
           </motion.button>
-        </div>
       </div>
 
       <DishDetailModal dish={inspectedDish} onClose={() => setInspectedDish(null)} />
